@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import PhotoGallery from "@/components/PhotoGallery";
 import { useState } from "react";
 import { ChevronDown, MapPin, Users, Bed, Bath, Waves, Utensils, Wifi, Flame, Trees, Mail, Phone } from "lucide-react";
 
@@ -61,6 +62,7 @@ export default function Home() {
           <div className="hidden md:flex gap-8">
             <a href="#about" className="text-sm text-foreground hover:text-primary transition-colors">About</a>
             <a href="#amenities" className="text-sm text-foreground hover:text-primary transition-colors">Amenities</a>
+            <a href="#gallery" className="text-sm text-foreground hover:text-primary transition-colors">Gallery</a>
             <a href="#location" className="text-sm text-foreground hover:text-primary transition-colors">Location</a>
             <a href="#booking" className="text-sm text-foreground hover:text-primary transition-colors">Book</a>
           </div>
@@ -219,6 +221,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Photo Gallery Section */}
+      <div id="gallery">
+        <PhotoGallery />
+      </div>
 
       {/* Dining Section */}
       <section className="py-20 bg-white">
