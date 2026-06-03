@@ -1,3 +1,4 @@
+import { useAuth } from "@/_core/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import PhotoGallery from "@/components/PhotoGallery";
@@ -15,6 +16,10 @@ import { ChevronDown, MapPin, Users, Bed, Bath, Waves, Utensils, Wifi, Flame, Tr
  */
 
 export default function Home() {
+  // The userAuth hooks provides authentication state
+  // To implement login/logout functionality, simply call logout() or redirect to getLoginUrl()
+  let { user, loading, error, isAuthenticated, logout } = useAuth();
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
