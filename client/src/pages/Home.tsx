@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import PhotoGallery from "@/components/PhotoGallery";
+import AvailabilityCalendar from "@/components/AvailabilityCalendar";
+import LocationMap from "@/components/LocationMap";
 import { useState } from "react";
 import { ChevronDown, MapPin, Users, Bed, Bath, Waves, Utensils, Wifi, Flame, Trees, Mail, Phone } from "lucide-react";
 
@@ -31,7 +33,7 @@ export default function Home() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Create mailto link with form data
-    const mailtoLink = `mailto:l.novoselac@gmail.com?subject=Villa August Booking Inquiry&body=Name: ${formData.name}%0DEmail: ${formData.email}%0DPhone: ${formData.phone}%0DCheck-in: ${formData.checkIn}%0DCheck-out: ${formData.checkOut}%0DGuests: ${formData.guests}%0D%0DMessage:%0D${formData.message}`;
+    const mailtoLink = `mailto:lovro95@yahoo.de?subject=Villa August M Booking Inquiry&body=Name: ${formData.name}%0DEmail: ${formData.email}%0DPhone: ${formData.phone}%0DCheck-in: ${formData.checkIn}%0DCheck-out: ${formData.checkOut}%0DGuests: ${formData.guests}%0D%0DMessage:%0D${formData.message}`;
     window.location.href = mailtoLink;
   };
 
@@ -58,11 +60,12 @@ export default function Home() {
       {/* Navigation */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
         <div className="container flex items-center justify-between py-4">
-          <div className="font-serif text-2xl font-bold text-primary">Villa August</div>
+          <div className="font-serif text-2xl font-bold text-primary">Villa August M</div>
           <div className="hidden md:flex gap-8">
             <a href="#about" className="text-sm text-foreground hover:text-primary transition-colors">About</a>
             <a href="#amenities" className="text-sm text-foreground hover:text-primary transition-colors">Amenities</a>
             <a href="#gallery" className="text-sm text-foreground hover:text-primary transition-colors">Gallery</a>
+            <a href="#availability" className="text-sm text-foreground hover:text-primary transition-colors">Availability</a>
             <a href="#location" className="text-sm text-foreground hover:text-primary transition-colors">Location</a>
             <a href="#booking" className="text-sm text-foreground hover:text-primary transition-colors">Book</a>
           </div>
@@ -78,7 +81,7 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative z-10 text-center text-white max-w-3xl mx-auto px-4">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold mb-4">Villa August</h1>
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold mb-4">Villa August M</h1>
           <p className="text-xl md:text-2xl mb-8 font-light">Luxury Group Vacation Rental in Central Istria</p>
           <p className="text-lg md:text-xl mb-12 opacity-90">Enchanted Mediterranean Retreat for Families & Friends</p>
           <a href="#booking">
@@ -251,6 +254,14 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Availability Calendar Section */}
+      <div id="availability">
+        <AvailabilityCalendar />
+      </div>
+
+      {/* Location Map Section */}
+      <LocationMap />
+
       {/* Location Section */}
       <section id="location" className="py-20 bg-background">
         <div className="container">
@@ -364,8 +375,8 @@ export default function Home() {
                   <Mail className="h-6 w-6 text-secondary flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-foreground mb-1">Email</p>
-                    <a href="mailto:l.novoselac@gmail.com" className="text-primary hover:underline">
-                      l.novoselac@gmail.com
+                    <a href="mailto:lovro95@yahoo.de" className="text-primary hover:underline">
+                      lovro95@yahoo.de
                     </a>
                   </div>
                 </div>
@@ -373,8 +384,8 @@ export default function Home() {
                   <Phone className="h-6 w-6 text-secondary flex-shrink-0 mt-1" />
                   <div>
                     <p className="font-semibold text-foreground mb-1">Phone / WhatsApp</p>
-                    <a href="tel:+385" className="text-primary hover:underline">
-                      Contact via form
+                    <a href="tel:+385981393405" className="text-primary hover:underline">
+                      +385 98 139 3405
                     </a>
                   </div>
                 </div>
@@ -479,7 +490,7 @@ export default function Home() {
                 Send Booking Inquiry
               </Button>
               <p className="text-xs text-muted-foreground text-center">
-                Your inquiry will be sent to the host via email. You'll receive a response shortly.
+                Your inquiry will be sent to lovro95@yahoo.de. You'll receive a response shortly.
               </p>
             </form>
           </div>
@@ -491,7 +502,7 @@ export default function Home() {
         <div className="container">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold mb-4">Villa August</h3>
+              <h3 className="font-serif text-lg font-bold mb-4">Villa August M</h3>
               <p className="text-white/70 text-sm">Luxury vacation rental in Central Istria, Croatia</p>
             </div>
             <div>
@@ -521,7 +532,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-white/20 pt-8 text-center text-sm text-white/70">
-            <p>© 2024 Villa August. All rights reserved. | Cere, Central Istria, Croatia</p>
+            <p>© 2024 Villa August M. All rights reserved. | Cere, Central Istria, Croatia</p>
           </div>
         </div>
       </footer>
